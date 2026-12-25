@@ -1,0 +1,17 @@
+# Separate Python 3.11/3.12 environment. Never install these into the printer helper.
+# Install a CUDA-enabled torch build suitable for the GPU/driver first (official selector).
+gradio>=5.49.1,<7
+spaces>=0.40,<1
+numpy>=1.26,<3
+Pillow>=12.0,<13
+omegaconf==2.3.0
+einops>=0.7,<1
+transformers>=4.35,<5
+trimesh>=4.0.5,<5
+rembg[cpu]>=2.0.67,<3
+huggingface-hub>=0.36,<1
+imageio[ffmpeg]>=2.37,<3
+xatlas>=0.0.9,<1
+moderngl>=5.10,<6
+# Reviewed source pinned to its inspected revision; needs compiler/CUDA tooling.
+git+https://github.com/tatsy/torchmcubes.git@a9ac95aa329957ba646e7bb057f825f5dfa77f38

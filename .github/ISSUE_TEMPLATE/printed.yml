@@ -1,0 +1,8 @@
+name: I printed something / طبعت حاجة
+description: How did the print come out?
+body:
+  - type: textarea
+    attributes: {label: What did you print and how did it come out? / طبعت إيه وطلعت إزاي؟}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Printer and filament / الطابعة والخامة}

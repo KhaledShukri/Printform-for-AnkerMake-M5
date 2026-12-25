@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Describe a design, review it in 3D, and export a printable STL for your AnkerMake M5.">
+  <title>Printform — 3D Print Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="entry.css">
+  <link rel="stylesheet" href="login-transition.css">
+  <link rel="stylesheet" href="workspace.css">
+  <link rel="stylesheet" href="approved-look.css" id="approved-look">
+  <link rel="stylesheet" href="user-guide.css">
+  <link rel="stylesheet" href="photo-studio.css">
+  <link rel="stylesheet" href="workflow-choices.css">
+  <link rel="stylesheet" href="mode-choice.css">
+  <link rel="stylesheet" href="sizes-page.css">
+  <link rel="stylesheet" href="preview-page.css">
+  <link rel="stylesheet" href="advanced-studio.css">
+  <script type="module" src="entry.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="entry" id="entry" aria-labelledby="entry-title">
+    <div class="entry-scene" aria-hidden="true">
+      <div class="entry-art"></div>
+      <div class="entry-light light-cyan"></div>
+      <div class="entry-light light-violet"></div>
+      <div class="entry-scan"></div>
+    </div>
+    <div class="entry-icons" aria-hidden="true">
+      <span class="entry-icon icon-cube">
+        <svg viewBox="0 0 48 48" fill="none"><path d="m24 5 16 9v20l-16 9-16-9V14l16-9Z M8 14l16 10 16-10 M24 24v19"/></svg>
+      </span>
+      <span class="entry-icon icon-layers">
+        <svg viewBox="0 0 48 48" fill="none"><path d="m24 8 17 9-17 9-17-9 17-9Z M7 24l17 9 17-9 M7 31l17 9 17-9"/></svg>
+      </span>
+      <span class="entry-icon icon-nozzle">
+        <svg viewBox="0 0 48 48" fill="none"><path d="M13 7h22v10l-7 6h-8l-7-6V7Z M24 23v7h9a4 4 0 0 1 0 8H15 M9 42h30"/></svg>
+      </span>
+    </div>
+    <form class="entry-content" id="entry-form">
+      <h1 id="entry-title">Printform</h1>
+      <p>3D Design Studio for AnkerMake M5</p>
+      <button class="primary" id="enter-studio" type="submit">Sign In</button>
+    </form>
+  </main>
+  <main class="login-transition" id="login-transition" aria-labelledby="login-title" hidden>
+    <div class="login-backdrop" aria-hidden="true"></div>
+    <div class="login-content">
+      <p class="login-credit" dir="ltr"><span class="login-credit-text">Designed by Khaled Shukri</span><span class="login-contact">(Contact us for your suggestions)</span></p>
+      <div class="login-film" aria-hidden="true">
+        <figure class="login-slide login-slide-towers">
+          <img src="login-kuwait-towers.jpg" alt="" width="1440" height="960">
+        </figure>
+        <figure class="login-slide login-slide-gulf">
+          <img src="login-kuwait-gulf.jpg" alt="" width="1440" height="873">
+        </figure>
+        <div class="login-stage">
+          <span class="login-orbit login-orbit-outer"></span>
+          <span class="login-orbit login-orbit-inner"></span>
+          <span class="login-platform"></span>
+          <div class="login-stack">
+            <span class="login-layer"></span>
+            <span class="login-layer"></span>
+            <span class="login-layer"></span>
+            <span class="login-layer"></span>
+          </div>
+          <span class="login-sweep"></span>
+        </div>
+      </div>
+      <div class="login-copy">
+        <div class="login-greeting" dir="ltr">
+          <h1 id="login-title" tabindex="-1" aria-describedby="login-message"><span class="welcome-word">Welcome</span> <span class="welcome-name"></span></h1>
+          <span class="login-brand-slot">
+            <span class="login-brand" dir="ltr">
+              <span>Printform</span>
+            </span>
+          </span>
+        </div>
+        <p id="login-message">Opening your design studio</p>
+      </div>
+      <div class="login-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </main>
+  <main id="user-guide" class="user-guide" hidden aria-labelledby="guide-title"></main>
+  <div id="studio-workspace" class="studio-space" hidden>
+  <div class="studio-lights" aria-hidden="true"></div>
+  <header class="shell masthead">
+    <div class="brand-block">
+    <a class="wordmark" href="./" aria-label="Printform home" aria-describedby="studio-credit">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="m5 19 11 6 11-6M5 13l11 6 11-6-11-6L5 13Z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="studio-brand-copy" dir="ltr" lang="en">
+        <span class="studio-brand-name">Printform</span>
+        <span class="studio-credit" id="studio-credit">Design by Khaled Shukri</span>
+      </span>
+    </a>
+    <a class="contact-us" id="contact-us" dir="ltr" lang="en" href="#contact-dialog" aria-haspopup="dialog">(Contact us for your suggestions)</a>
+    </div>
+    <div class="top-controls">
+      <details class="studio-help-menu" id="studio-help-menu" dir="ltr">
+        <summary lang="en"><svg class="help-book" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-3-2-6-2-9-1v15c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1Zm0 0v15"/></svg><span>How to use</span><svg class="help-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary>
+        <div class="help-menu-options">
+          <button id="return-to-guide" type="button"><span class="help-option-icon" aria-hidden="true">?</span><span><strong>User Guide</strong><small>Step-by-step illustrated guide</small></span></button>
+          <a id="download-user-guide" href="user-guide-en.pdf" target="_blank" rel="noopener"><span class="help-option-icon help-pdf" aria-hidden="true">EN</span><span><strong>English PDF</strong><small>Simple steps with illustrated examples</small></span></a>
+          <a id="download-user-guide-ar" href="user-guide-ar.pdf" target="_blank" rel="noopener" lang="ar"><span class="help-option-icon help-pdf" aria-hidden="true">ع</span><span><strong>PDF بالعربي</strong><small>خطوات بسيطة بالصور والأمثلة</small></span></a>
+          <a id="download-beginner-guide" href="beginner-guide-en.pdf" target="_blank" rel="noopener"><span class="help-option-icon help-pdf" aria-hidden="true">1-6</span><span><strong>Beginner guide (EN)</strong><small>Only the link: what each of the six cards needs</small></span></a>
+          <a id="download-beginner-guide-ar" href="beginner-guide-ar.pdf" target="_blank" rel="noopener" lang="ar"><span class="help-option-icon help-pdf" aria-hidden="true">١-٦</span><span><strong>الدليل المبسّط (عربي)</strong><small>بالرابط بس: كل كارت من الستة محتاج إيه</small></span></a>
+        </div>
+      </details>
+      <span class="printer" dir="ltr">AnkerMake M5</span>
+      <button class="language" id="language" type="button" aria-label="Switch to Arabic" lang="ar">عربي</button>
+    </div>
+  </header>
+  <main class="shell">
+    <div class="intro studio-cover">
+      <div class="studio-image" aria-hidden="true"></div>
+      <div class="studio-sweep" aria-hidden="true"></div>
+      <div class="studio-cover-copy">
+      <p class="welcome-note" id="studio-welcome" tabindex="-1" dir="ltr"></p>
+      <h1 data-t="title">3D Print Assistant</h1>
+      <p data-t="intro">Describe a design, review it in 3D, and export an STL for your AnkerMake M5.</p>
+      </div>
+    </div>
+    <section id="workflow-choices" class="workflow-choices" aria-labelledby="workflow-title"></section>
+    <section id="description-studio" class="panel description-studio" hidden aria-label="Create from description"></section>
+    <section id="sketch-studio" class="panel advanced-studio" hidden aria-label="Engineering sketch"></section>
+    <section id="ai-studio" class="panel advanced-studio" hidden aria-label="AI design"></section>
+    <details id="import-studio" class="panel photo-studio" hidden></details>
+    <details id="photo-studio" class="panel photo-studio" hidden></details>
+    <div id="cad-workflow">
+    <details id="custom-studio" class="panel advanced-studio"></details>
+    <section class="studio-catalog" aria-labelledby="studio-catalog-title">
+      <h2 id="studio-catalog-title" data-t="designCategories">Design categories</h2>
+      <div id="design-categories" class="design-categories" role="group" aria-labelledby="studio-catalog-title"></div>
+      <div id="catalog-options" class="catalog-options">
+        <div id="design-choices" class="design-choices" role="group"></div>
+      </div>
+      <select id="design-type" hidden aria-labelledby="studio-catalog-title"></select>
+    </section>
+    <section class="panel device-setup" id="design-settings" tabindex="-1" aria-label="Device selection and optional description">
+        <fieldset id="phone-options" class="phone-options">
+          <legend class="heading" data-t="phoneModel">Device model</legend>
+          <label class="design-control">
+            <span class="micro" data-t="phoneBrand">Brand</span>
+            <select id="phone-brand" dir="ltr"></select>
+          </label>
+          <label class="design-control">
+            <span class="micro" data-t="phoneFamily">Device family</span>
+            <select id="phone-family" dir="ltr"></select>
+          </label>
+          <label class="design-control">
+            <span class="micro" data-t="device">Device</span>
+            <select id="phone-model" dir="ltr"></select>
+          </label>
+          <div id="phone-measurements" hidden>
+            <label id="phone-case-label" class="check-option">
+              <input type="checkbox" id="phone-case"><span data-t="phoneCase">With case</span>
+            </label>
+            <div class="dimension-list">
+              <label><span data-t="phoneWidth">Device width (mm)</span><input id="phone-width" type="number" min="40" max="230" step=".01" dir="ltr"></label>
+              <label><span data-t="phoneHeight">Device height (mm)</span><input id="phone-height" type="number" min="65" max="330" step=".01" dir="ltr"></label>
+              <label><span data-t="phoneThickness">Device thickness (mm)</span><input id="phone-thickness" type="number" min="4" max="28" step=".01" dir="ltr"></label>
+            </div>
+            <p class="micro" id="phone-note" role="status"></p>
+          </div>
+        </fieldset>
+        <form id="request-form">
+          <label class="heading" for="request" data-t="requestLabel">Describe your design</label>
+          <textarea id="request" rows="3" maxlength="500" dir="auto" data-tp="placeholder" placeholder="A blue phone stand, 82 mm wide, with a 16 mm cable slot."></textarea>
+          <div class="row request-actions">
+            <button class="primary" type="submit" data-t="apply">Apply description</button>
+          </div>
+        </form>
+        <p class="notice" id="request-status" role="status" hidden></p>
+    </section>
+    <div class="workspace">
+      <div class="right-side">
+        <section class="panel preview-card" aria-labelledby="preview-heading">
+          <div class="preview-heading row">
+            <div><h2 id="preview-heading" data-t="model">Phone / tablet stand</h2><span class="micro" id="status" role="status"></span></div>
+            <div class="preview-tools row">
+              <a class="quiet" href="#design-settings" data-t="editDesign">Edit design</a>
+              <button id="home-view" type="button" class="quiet" data-t="resetView">Reset view</button>
+            </div>
+          </div>
+          <div class="preview-forms">
+            <h3 id="form-heading" data-t="designShape">Shape</h3>
+            <div id="design-forms" role="group" aria-labelledby="form-heading"></div>
+          </div>
+          <div class="viewport" id="viewport" aria-label="Interactive preview of your design">
+            <div class="grid-overlay" aria-hidden="true"></div><p id="preview-unavailable" class="notice" hidden data-t="noWebGL">The 3D preview is unavailable on this device. STL export remains available.</p>
+          </div>
+          <div class="build-controls">
+            <button id="play-build" class="build-button" type="button" hidden>Play build preview</button>
+            <div class="build-copy">
+              <span id="build-status" role="status"></span>
+              <span id="fit-note"></span>
+            </div>
+          </div>
+          <div class="preview-caption row"><span class="micro" data-t="orbit">Drag to rotate · Scroll or pinch to zoom</span><strong dir="ltr" id="model-size"></strong></div>
+          <section class="preview-device" id="preview-device" aria-labelledby="preview-device-heading" hidden>
+            <div class="device-summary">
+              <h3 id="preview-device-heading" data-t="fitFor">Fitted for</h3>
+              <strong id="preview-device-name" dir="auto"></strong>
+              <p id="preview-device-source" class="micro"></p>
+            </div>
+            <dl class="device-dimensions">
+              <div><dt data-t="width">Width</dt><dd dir="ltr"><span id="preview-phone-width"></span> <span data-t="fitUnit">mm</span></dd></div>
+              <div><dt data-t="height">Height</dt><dd dir="ltr"><span id="preview-phone-height"></span> <span data-t="fitUnit">mm</span></dd></div>
+              <div><dt data-t="fitThickness">Thickness</dt><dd dir="ltr"><span id="preview-phone-thickness"></span> <span data-t="fitUnit">mm</span></dd></div>
+            </dl>
+          </section>
+          <section class="product-colors" aria-labelledby="color-heading">
+            <div class="palette-heading row">
+              <h2 id="color-heading" data-t="color">Product colors</h2>
+              <div id="palette-strip" class="palette-strip" role="img" aria-label="Current body colors"></div>
+            </div>
+            <div class="color-controls">
+              <div class="paint-slot" role="group" aria-labelledby="body-color-heading">
+                <div class="row"><h3 id="body-color-heading" data-t="baseColor">Body color</h3></div>
+                <div class="paint-inputs">
+                  <label class="color-value">
+                    <span data-t="pickColor">Pick color</span>
+                    <input id="base-color" type="color" value="#3268f2">
+                  </label>
+                  <label class="color-value">
+                    <span data-t="hexColor">HEX</span>
+                    <input id="base-color-hex" type="text" dir="ltr" value="#3268F2" maxlength="7" spellcheck="false" autocomplete="off">
+                  </label>
+                </div>
+              </div>
+              <div class="paint-slot" id="lid-color-field" role="group" aria-labelledby="lid-color-heading" hidden>
+                <div class="row">
+                  <h3 id="lid-color-heading" data-t="lidColor">Lid color</h3>
+                  <button id="lid-match-body" type="button" class="quiet" data-t="matchBody" hidden>Match body</button>
+                </div>
+                <div class="paint-inputs">
+                  <label class="color-value">
+                    <span data-t="pickColor">Pick color</span>
+                    <input id="lid-color" type="color" value="#3268f2">
+                  </label>
+                  <label class="color-value">
+                    <span data-t="hexColor">HEX</span>
+                    <input id="lid-color-hex" type="text" dir="ltr" value="#3268F2" maxlength="7" spellcheck="false" autocomplete="off">
+                  </label>
+                </div>
+              </div>
+            </div>
+            <div id="colors" class="swatches" role="group" aria-label="Quick body colors"></div>
+            <div id="color-bands" class="color-bands"></div>
+            <div class="row color-actions">
+              <button id="add-color-band" type="button" class="secondary" data-t="addBand">Add color band</button>
+              <button id="color-letters" type="button" class="secondary" data-t="colorLetters" hidden>Color raised letters</button>
+            </div>
+            <p class="micro" id="color-caption" data-t="filament" hidden>Each band starts at a height measured from the print bed.</p>
+            <p class="notice" id="palette-status" role="status" hidden></p>
+          </section>
+          <div class="actions row">
+            <button type="button" class="secondary" id="approve" data-t="approve">Approve design</button>
+            <button type="button" class="primary" id="download" disabled data-t="export">Download STL</button>
+            <button type="button" class="secondary" id="download-lid" hidden disabled data-t="exportLid">Download lid STL</button>
+          </div>
+          <div class="actions row">
+            <button type="button" class="primary" id="m5-print" data-m5="print" disabled>Print</button>
+            <button type="button" class="secondary" id="m5-print-lid" data-m5="lid" hidden>Print lid</button>
+            <button type="button" class="quiet" id="m5-change" data-m5="change" hidden>Change printer</button>
+            <p id="m5-status" class="micro" role="status"></p>
+          </div>
+          <dialog id="m5-setup" aria-labelledby="m5-setup-title">
+            <h2 id="m5-setup-title" data-m5="setup">Set up Wi-Fi printing</h2>
+            <ol>
+              <li data-m5="power">Turn on the M5 and connect it to Wi-Fi.</li>
+              <li data-m5="connect">On the Windows PC or Mac next to the printer, run Install everything once, then press Sign in to Anker below.</li>
+              <li data-m5="select">Find and select your M5.</li>
+            </ol>
+            <div class="row">
+              <button type="button" class="secondary" id="m5-signin" data-m5="signin">Sign in to Anker</button>
+              <button type="button" class="secondary" id="m5-find" data-m5="find">Find printers</button>
+              <select id="m5-printers" aria-labelledby="m5-setup-title" hidden></select>
+              <button type="button" class="primary" id="m5-save" data-m5="save" hidden>Save and check fit</button>
+            </div>
+            <p id="m5-setup-status" class="micro" role="status"></p>
+            <form method="dialog">
+              <button class="quiet" data-m5="close">Close</button>
+            </form>
+          </dialog>
+          <div class="actions row color-exports">
+            <button type="button" class="secondary" id="download-color" disabled data-t="exportColor">Color 3MF</button>
+            <button type="button" class="secondary" id="download-lid-color" hidden disabled data-t="exportLidColor">Lid color 3MF</button>
+            <button type="button" class="quiet" id="download-color-plan" hidden disabled data-t="exportPlan">Filament change plan</button>
+            <p class="micro" id="color-export-note" hidden data-t="colorExportNote">Use the filament change plan to set up manual color swaps on the M5.</p>
+          </div>
+        </section>
+      </div>
+      <div class="panel controls">
+
+        <label id="lettering-field" class="design-control" hidden>
+          <span class="heading" id="lettering-label">Nameplate text</span>
+          <input id="lettering" type="text" dir="auto" maxlength="38">
+        </label>
+        <hr>
+        <div class="row"><h2 data-t="dimensions">Dimensions</h2><button id="reset" class="quiet" type="button" data-t="reset">Reset</button></div>
+        <div class="dimension-list" id="dimension-list"></div>
+        <p class="micro" id="depth-note" hidden></p>
+        <p class="micro" id="ball-note" data-t="ballNote" hidden>Check the first layers of the ball for overhangs in your slicer.</p>
+      </div>
+      <div class="workspace-help">
+        <details class="panel studio" id="studio-instructions">
+          <summary data-t="studio">Print in eufyMake Studio</summary>
+          <ol>
+            <li data-t="studioOne">On your Windows computer, import the downloaded STL in eufyMake Studio.</li>
+            <li data-t="studioTwo">Select the M5 profile and your filament, then slice and check the preview.</li>
+            <li data-t="studioThree">Confirm Print in Studio and choose your paired M5.</li>
+          </ol>
+          <a href="https://support.ankermake.com/s/article/How-to-Use-the-AnkerMake-Slicer-Software" target="_blank" rel="noopener noreferrer" data-t="official">eufyMake Studio guide</a>
+        </details>
+        <details class="panel studio">
+          <summary data-t="refs">Find reference designs</summary>
+          <p data-t="refIntro">Search free designs on the original sites for ideas. The stand shown here is generated from your own settings.</p>
+          <div class="ref-links">
+            <a id="printables" target="_blank" rel="noopener noreferrer">Printables</a>
+            <a id="thingiverse" target="_blank" rel="noopener noreferrer">Thingiverse</a>
+          </div>
+        </details>
+      </div>
+    </div>
+    </div>
+  </main>
+  <footer class="shell" data-t="footer">Printform · Browser-based design workspace</footer>
+  </div>
+<dialog id="contact-dialog" class="contact-dialog" aria-labelledby="contact-title">
+            <h2 id="contact-title" data-contact="title">Contact us</h2>
+            <form id="contact-form">
+              <label><span data-contact="name">Name</span><input name="name" type="text" maxlength="80" required autocomplete="name"></label>
+              <label><span data-contact="email">Email</span><input name="email" type="email" maxlength="120" required autocomplete="email" dir="ltr"></label>
+              <label><span data-contact="text">Suggestion</span><textarea name="text" rows="5" maxlength="1500" required></textarea></label>
+              <p id="contact-status" role="status"></p>
+              <div class="contact-actions">
+                <button type="submit" data-contact="send">Send</button>
+                <button type="button" id="contact-copy" data-contact="copy" hidden>Copy message</button>
+                <button type="button" id="contact-close" data-contact="close">Close</button>
+              </div>
+            </form>
+          </dialog>
+</body>
+</html>

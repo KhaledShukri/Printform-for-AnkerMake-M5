@@ -1,0 +1,8 @@
+gradio==5.49.1
+spaces>=0.40,<1
+torch==2.8.0
+transformers>=4.45,<5
+accelerate>=1.0,<2
+huggingface-hub>=0.36,<1
+manifold3d>=3.0,<4
+numpy>=1.26,<3

@@ -1,0 +1,13 @@
+# Windows local worker (installed by Install-Photo-3D-Windows.ps1 into its own venv).
+# torch 2.8.0 (CUDA 12.6 build) is installed first from download.pytorch.org/whl/cu126.
+gradio==5.49.1
+numpy>=1.26,<3
+Pillow>=10.0,<12
+scikit-image>=0.25,<1
+omegaconf==2.3.0
+einops>=0.7,<1
+transformers>=4.35,<5
+trimesh>=4.0.5,<5
+rembg[cpu]>=2.0.67,<3
+imageio[ffmpeg]>=2.37,<3
+huggingface-hub>=0.36,<1

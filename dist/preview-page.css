@@ -1,0 +1,12 @@
+/* Full-screen model preview opened beside every Print button. */
+#preview-page { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; overflow: auto; color: #edf6ff; background: linear-gradient(180deg, #151b2e, #0e1324); }
+.preview-inner { max-width: 900px; margin: 0 auto; padding: 20px 16px 40px; }
+#preview-page h2 { margin: 18px 0 10px; color: #ffd587; }
+#preview-page h2:focus { outline: none; }
+#preview-page-canvas { min-height: 340px; border: 1px solid #38445f; border-radius: 16px; overflow: hidden; }
+#preview-page-canvas canvas { display: block; width: 100%; height: 340px; touch-action: none; }
+#preview-page-size { font-weight: 700; }
+#preview-page-note { color: #b8c6dc; }
+.preview-page-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+#preview-page-back, #preview-page-download { cursor: pointer; font: inherit; color: #edf6ff; background: #1f2842; border: 1px solid #5d6b86; border-radius: 999px; padding: 10px 18px; }
+#preview-page-print { cursor: pointer; font: inherit; font-weight: 700; color: #14192b; background: #ffd587; border: 1px solid #ffd587; border-radius: 999px; padding: 10px 18px; }

@@ -1,0 +1,8 @@
+name: Something did not work / فيه مشكلة
+description: Tell us what happened
+body:
+  - type: textarea
+    attributes: {label: What did you do, and what happened? / عملت إيه وحصل إيه؟}
+    validations: {required: true}
+  - type: input
+    attributes: {label: Computer or phone, and browser / الجهاز والمتصفح}

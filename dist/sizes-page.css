@@ -1,0 +1,39 @@
+/* Default sizes page and the two cards that open it. */
+#sizes-page { width: 100%; max-width: 100%; height: 100%; max-height: 100%; margin: 0; padding: 0; border: 0; overflow: auto; color: #edf6ff; background: linear-gradient(180deg, #151b2e, #0e1324); }
+.sizes-inner { max-width: 980px; margin: 0 auto; padding: 20px 16px 40px; }
+#sizes-page h2 { margin: 18px 0 6px; color: #ffd587; font-size: 1.6rem; }
+#sizes-page h2:focus { outline: none; }
+#sizes-back, .sizes-tools button { cursor: pointer; font: inherit; color: #edf6ff; background: #1f2842; border: 1px solid #5d6b86; border-radius: 999px; padding: 8px 16px; }
+.sizes-tools { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.sizes-tools button[aria-pressed="true"] { color: #14192b; background: #ffd587; border-color: #ffd587; font-weight: 700; }
+#sizes-search { flex: 1 1 220px; font: inherit; color: #fff; background: #0e1324; border: 1px solid #5d6b86; border-radius: 999px; padding: 8px 16px; }
+#sizes-limit { margin: 0; color: #9fe3d8; font-weight: 700; }
+#sizes-count, #sizes-stand { color: #b8c6dc; }
+.sizes-scroll { overflow-x: auto; border: 1px solid #38445f; border-radius: 16px; }
+#sizes-page table { width: 100%; border-collapse: collapse; }
+#sizes-page th, #sizes-page td { padding: 9px 10px; text-align: start; border-bottom: 1px solid #2a3450; }
+#sizes-page thead th { background: #232d4a; color: #ffd587; white-space: nowrap; }
+#sizes-page tbody tr:nth-child(even) { background: #171e33; }
+#sizes-page tbody th { font-weight: 600; }
+#sizes-page tbody td { font-variant-numeric: tabular-nums; }
+#sizes-page td.sizes-empty { color: #5d6b86; }
+#sizes-page td.sizes-other { color: #b8c6dc; font-size: .9rem; }
+/* The size card stands out from the dark page: bright gold with dark text, in its usual place. */
+button.workflow-limit-card, .simple-sizes { font: inherit; text-align: start; cursor: pointer; color: #14192b; background: linear-gradient(100deg, #ffe27a, #ffb23e); border: 2px solid #fff3c4; box-shadow: 0 0 0 4px rgba(255, 193, 66, .28), 0 10px 28px rgba(255, 178, 62, .35); }
+button.workflow-limit-card { width: 100%; }
+button.workflow-limit-card strong, button.workflow-limit-card .workflow-max-size, button.workflow-limit-card small { color: #14192b; font-weight: 700; }
+button.workflow-limit-card svg { stroke: #14192b; stroke-width: 2; }
+button.workflow-limit-card:hover, button.workflow-limit-card:focus-visible, .simple-sizes:hover, .simple-sizes:focus-visible { filter: brightness(1.08); border-color: #fff; }
+.sizes-hint { color: #ffe27a; background: #14192b; border-radius: 999px; padding: 6px 14px; font-weight: 800; }
+.simple-sizes { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; border-radius: 16px; padding: 10px 14px; }
+.simple-sizes small, .simple-sizes small b, .simple-print-side .simple-sizes small, .simple-print-side .simple-sizes small b { color: #14192b; }
+@media (max-width: 600px) { #sizes-page table { font-size: .82rem; } #sizes-page th, #sizes-page td { padding: 7px 6px; } #sizes-page td.sizes-other { min-width: 150px; } }
+/* Shape gallery: picture and Make this in the first column (10 Dec 2026). */
+#sizes-page .sizes-name { display: grid; grid-template-columns: 64px 1fr; grid-template-rows: auto auto; column-gap: .6rem; row-gap: .25rem; align-items: center; text-align: start; min-width: 11rem; }
+#sizes-page .sizes-thumb { grid-row: span 2; width: 64px; height: 64px; border-radius: .5rem; background: #eef3fb; object-fit: contain; }
+#sizes-page .sizes-make { justify-self: start; padding: .2rem .6rem; border: 1px solid #2f9e6e; border-radius: .4rem; background: #2f9e6e; color: #fff; font: inherit; font-size: .8rem; font-weight: 700; cursor: pointer; }
+#sizes-page .sizes-make:hover, #sizes-page .sizes-make:focus-visible { background: #237a55; }
+.sizes-testday{margin:.6rem 0;padding:.6rem .9rem;border:2px dashed #f2b705;border-radius:12px;background:rgba(242,183,5,.08)}
+.sizes-testday h3{margin:0 0 .4rem;font-size:1rem}
+.sizes-testday ol{margin:0;padding-inline-start:1.2rem;display:grid;gap:.35rem}
+.sizes-testday li span{margin-inline-end:.5rem}
