@@ -17,8 +17,10 @@
   <link rel="stylesheet" href="sizes-page.css">
   <link rel="stylesheet" href="preview-page.css">
   <link rel="stylesheet" href="advanced-studio.css">
+  <link rel="stylesheet" href="visits.css">
   <script type="module" src="entry.js"></script>
   <script type="module" src="app.js"></script>
+  <script type="module" src="visits.js"></script>
 </head>
 <body>
   <main class="entry" id="entry" aria-labelledby="entry-title">
@@ -39,6 +41,7 @@
         <svg viewBox="0 0 48 48" fill="none"><path d="M13 7h22v10l-7 6h-8l-7-6V7Z M24 23v7h9a4 4 0 0 1 0 8H15 M9 42h30"/></svg>
       </span>
     </div>
+    <span class="visits-count visits-entry" data-visits hidden></span>
     <form class="entry-content" id="entry-form">
       <h1 id="entry-title">Printform</h1>
       <p>3D Design Studio for AnkerMake M5</p>
@@ -327,6 +330,7 @@
     </div>
     </div>
   </main>
+  <div class="shell visits-row"><span class="visits-count" data-visits hidden></span></div>
   <footer class="shell" data-t="footer">Printform · Browser-based design workspace</footer>
   </div>
 <dialog id="contact-dialog" class="contact-dialog" aria-labelledby="contact-title">

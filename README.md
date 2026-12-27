@@ -40,7 +40,7 @@ Models are exported as STL or color 3MF. Nothing is sent to a printer unless you
 > - **Printing straight from the program has never been tried on a real M5.** Always check the layer preview. You can download the STL and print it with eufyMake Studio instead.
 > - macOS parts have not been tried on a real Mac.
 > - The free AI and photo services share one small daily allowance between all visitors. When it is used up, try again later.
-> - In the cloud options, your description or photo is sent to a public [Hugging Face](https://huggingface.co/) service only when you press Generate. The page keeps no accounts, no visitor counter and no address log. GitHub and Hugging Face have their own logs.
+> - In the cloud options, your description or photo is sent to a public [Hugging Face](https://huggingface.co/) service only when you press Generate. The page keeps no accounts and no address log; it shows a total visit count, which stores one number only. GitHub and Hugging Face have their own logs.
 > - Check fit, strength and sizes before you rely on a part.
 
 This is an unofficial project, not affiliated with Anker, eufyMake or Prusa.

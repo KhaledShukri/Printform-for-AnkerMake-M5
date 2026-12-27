@@ -3,6 +3,6 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Strict-Transport-Security: max-age=31536000
 /
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.hf.space wss://*.hf.space https://huggingface.co http://127.0.0.1:7861 ws://127.0.0.1:7861 http://127.0.0.1:7862 http://127.0.0.1:8765; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://*.hf.space wss://*.hf.space https://huggingface.co http://127.0.0.1:7861 ws://127.0.0.1:7861 http://127.0.0.1:7862 http://127.0.0.1:8765 https://printform-counter.pages.dev; worker-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
 /photo-3d-setup.html
   Content-Security-Policy: default-src 'self'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
